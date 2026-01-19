@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>HTML Forms</h2>
+
+<form action="" method="post">
+  <label for="shortURL">shortURL:</label><br>
+  <input type="text" id="shortURL" name="shortURL" value=""><br>
+
+  <label for="fullURL">fullURL:</label><br>
+  <input type="text" id="fullURL" name="fullURL" value=""><br><br>
+
+  <input type="submit" value="Submit">
+</form>
+
+<ul>
+  {% for key, value in aliasses.items() %}
+      <li>{{ key|e }} : {{ value|e }}</li>
+  {% endfor %}
+</ul>
+
+
+<ul>
+  {% for item in errors %}
+    <li>{{item}}</li>
+  {% endfor %}
+</ul>

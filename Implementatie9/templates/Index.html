@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href= {{ url_for('static', filename='style.css') }}>
+  <link rel="stylesheet" href= {{ url_for('static', filename="style.css") }}>
+</head>
+<body>
+
+<h2 class="STYLING">HTML Forms</h2>
+
+<img src={{url_for('static', filename="umoeder.png")}} alt="">
+<img src="" alt="">
+
+<form action="" method="post">
+  <label for="shortURL">shortURL:</label><br>
+  <input type="text" id="shortURL" name="shortURL" value="{{randomASCII}}" readonly><br>
+
+  <label for="fullURL">fullURL:</label><br>
+  <input type="text" id="fullURL" name="fullURL" value=""><br><br>
+
+  <input type="submit" value="Submit">
+</form>
+<ul>
+  {% for key, value in aliasses.items() %}
+      <li>{{ key|e }} : {{ value|e }}</li>
+  {% endfor %}
+</ul>
+
+<ul>
+  {% for item in errors %}
+    <li>{{item}}</li>
+  {% endfor %}
+</ul>
